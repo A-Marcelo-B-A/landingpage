@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<!-- Configuração da página: metadados, título e recursos externos -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffffff">
+    <title>MoveFit | Seu app fitness</title>
+    <!-- Folha de estilos principal da landing page -->
+    <link href="style.css" rel="stylesheet" />
+    <!-- Pré-carregamento e importação da fonte Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Cabeçalho: identidade da marca e acesso ao botão de download -->
+    <header class="site-header">
+        <a class="brand" href="#hero" aria-label="MoveFit - início">
+            <span class="brand-mark" aria-hidden="true">M</span>
+            <span class="brand-name">MoveFit</span>
+        </a>
+        <a class="download-button" href="#download">Baixar app</a>
+    </header>
+
+    <main>
+        <!-- Seção principal de apresentação do aplicativo -->
+        <section class="hero" id="hero" aria-labelledby="hero-title">
+            <div class="hero-content">
+                <!-- Texto de apresentação e título principal -->
+                <div class="hero-copy">
+                    <p class="eyebrow">Seu ritmo, sua jornada</p>
+                    <h1 id="hero-title">O app perfeito para acompanhar sua vida fitness</h1>
+                </div>
+
+                <!-- Prévia visual do aplicativo -->
+                <div class="hero-preview">
+                    <img src="images/print_1.png" alt="Tela de resumo do app MoveFit com círculos de atividade, passos e distância">
+                </div>
+
+                <!-- Lista dos principais benefícios exibidos na seção -->
+                <ul class="hero-highlights" aria-label="Destaques do aplicativo">
+                    <li><span aria-hidden="true">❤️</span> Saúde</li>
+                    <li><span aria-hidden="true">🏃</span> Exercícios</li>
+                    <li><span aria-hidden="true">👫</span> Amigos</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Seção de funcionalidades com recursos oferecidos pelo aplicativo -->
+        <section class="features-section" id="funcionalidades" aria-labelledby="features-title">
+            <div class="content-container">
+                <!-- Título e introdução da seção de recursos -->
+                <div class="section-heading">
+                    <p class="eyebrow">Tudo em um só lugar</p>
+                    <h2 id="features-title">Recursos para acompanhar sua evolução</h2>
+                </div>
+
+                <div class="feature-list">
+                    <!-- Recurso 1: definição e acompanhamento de metas -->
+                    <article class="feature-item">
+                        <div class="feature-image">
+                            <img src="images/print_2.png" alt="Tela para definir uma meta diária de calorias">
+                        </div>
+                        <div class="feature-copy">
+                            <h3>Metas que acompanham seu ritmo</h3>
+                            <p>Ajuste sua meta diária de calorias e acompanhe sua atividade de um jeito simples, respeitando o seu ritmo.</p>
+                        </div>
+                    </article>
+
+                    <!-- Recurso 2: seleção de exercícios disponíveis -->
+                    <article class="feature-item">
+                        <div class="feature-image">
+                            <img src="images/print_3.png" alt="Lista de exercícios com opções de caminhada, corrida e treino funcional">
+                        </div>
+                        <div class="feature-copy">
+                            <h3>Encontre seu próximo exercício</h3>
+                            <p>Explore atividades como caminhada, corrida e treino funcional para manter sua rotina ativa e variada.</p>
+                        </div>
+                    </article>
+
+                    <!-- Recurso 3: compartilhamento de atividades com amigos -->
+                    <article class="feature-item">
+                        <div class="feature-image">
+                            <img src="images/print_4.png" alt="Tela de compartilhamento de atividades e círculos de movimento com amigos">
+                        </div>
+                        <div class="feature-copy">
+                            <h3>Evolua junto com seus amigos</h3>
+                            <p>Compartilhe suas atividades, acompanhe as conquistas da sua comunidade e celebre cada progresso junto com seus amigos.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Chamada final para incentivar o download do aplicativo -->
+        <section class="download-cta" id="download" aria-labelledby="download-title">
+            <div class="content-container cta-content">
+                <p class="eyebrow">Seu próximo passo começa aqui</p>
+                <h2 id="download-title">Leve sua jornada fitness com você</h2>
+                <a class="download-button cta-button" href="#">Baixar o app</a>
+                <p class="cta-note">Totalmente gratuito</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé: direitos autorais e links para redes sociais -->
+    <footer class="site-footer" id="footer">
+        <div class="content-container footer-content">
+            <p>Todos os direitos reservados</p>
+            <nav class="social-links" aria-label="Redes sociais">
+                <!-- Link de acesso ao WhatsApp com ícone SVG -->
+                <a class="social-link" href="#" aria-label="WhatsApp">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <path fill="#25D366" d="M12 2a10 10 0 0 0-8.66 15l-1.1 4.02 4.1-1.08A10 10 0 1 0 12 2Z" />
+                        <path fill="#fff" d="M16.6 14.2c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.9 1s-.3.2-.6.1c-.3-.1-1.1-.4-2.1-1.3-.8-.7-1.3-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5 0-.1-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.2-1 1-1 2.3s1 2.7 1.2 2.9c.1.2 2 3.1 4.8 4.3.7.3 1.2.5 1.6.6.7.2 1.3.2 1.8.1.5-.1 1.4-.6 1.6-1.2.2-.6.2-1.1.2-1.2-.1-.2-.3-.3-.5-.4z" />
+                    </svg>
+                </a>
+                <!-- Link de acesso ao Instagram com ícone SVG e gradiente -->
+                <a class="social-link" href="#" aria-label="Instagram">
+                    <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                        <defs>
+                            <linearGradient id="instagram-gradient" x1="3" y1="21" x2="21" y2="3" gradientUnits="userSpaceOnUse">
+                                <stop stop-color="#FFD776" />
+                                <stop offset=".5" stop-color="#F56040" />
+                                <stop offset="1" stop-color="#C13584" />
+                            </linearGradient>
+                        </defs>
+                        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="url(#instagram-gradient)" stroke-width="2" />
+                        <circle cx="12" cy="12" r="4" fill="none" stroke="url(#instagram-gradient)" stroke-width="2" />
+                        <circle cx="17.5" cy="6.5" r="1.25" fill="#C13584" />
+                    </svg>
+                </a>
+            </nav>
+        </div>
+    </footer>
+
+</body>
+
+</html>

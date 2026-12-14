@@ -1,0 +1,477 @@
+/* Configuração global: definição do modelo de caixa e tamanho padrão dos elementos */
+* {
+    box-sizing: border-box;
+}
+
+/* Estilos gerais da página: margem, cores, fundo e fonte padrão */
+body {
+    margin: 0;
+    color: #17231d;
+    background: #fff;
+    font-family: 'Roboto', Arial, sans-serif;
+}
+
+/* Estilos padrão dos links: herdam a cor e removem o sublinhado */
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Largura máxima compartilhada pelo cabeçalho, hero e conteúdo principal */
+.site-header,
+.hero-content,
+.content-container {
+    width: min(100% - 3rem, 1200px);
+    margin: 0 auto;
+}
+
+/* Cabeçalho: altura, alinhamento da marca e do botão de download */
+.site-header {
+    min-height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+/* Identidade da marca: posicionamento do nome e do símbolo */
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.65rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+/* Símbolo circular da marca MoveFit */
+.brand-mark {
+    width: 2.5rem;
+    height: 2.5rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #fff;
+    background: #145c3d;
+    font-size: 1.35rem;
+    font-weight: 700;
+}
+
+/* Botão principal: formato arredondado, cores e transição visual */
+.download-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    padding: 0.7rem 1.25rem;
+    border-radius: 999px;
+    color: #fff;
+    background: #176b46;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: background-color 160ms ease;
+}
+
+/* Estado visual do botão ao passar o mouse */
+.download-button:hover {
+    background: #105537;
+}
+
+/* Destaque de foco para navegação por teclado */
+.download-button:focus-visible,
+.brand:focus-visible {
+    outline: 3px solid #9bd6b8;
+    outline-offset: 4px;
+}
+
+/* Seção hero: ocupa a tela e centraliza verticalmente o conteúdo */
+.hero {
+    min-height: calc(100vh - 5rem);
+    min-height: calc(100svh - 5rem);
+    display: flex;
+    align-items: center;
+    padding: 2rem 0 3rem;
+}
+
+/* Distribuição das três áreas do hero em linha */
+.hero-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(1.5rem, 4vw, 4rem);
+}
+
+/* Distribuição flexível do texto e dos destaques */
+.hero-copy,
+.hero-highlights {
+    flex: 1 1 0;
+}
+
+/* Texto de destaque acima dos títulos das seções */
+.eyebrow {
+    margin: 0 0 0.8rem;
+    color: #176b46;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+/* Título principal da seção hero */
+.hero-copy h1 {
+    max-width: 20rem;
+    margin: 0;
+    font-size: clamp(2rem, 3.2vw, 3.25rem);
+    font-weight: 500;
+    line-height: 1.15;
+}
+
+/* Área central para a imagem de prévia do aplicativo */
+.hero-preview {
+    flex: 0 1 31%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Ajuste responsivo da imagem principal exibida no hero */
+.hero-preview img {
+    display: block;
+    width: 100%;
+    max-width: 20rem;
+    max-height: 76svh;
+    object-fit: contain;
+}
+
+/* Lista lateral de benefícios da seção hero */
+.hero-highlights {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column;
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: clamp(1.1rem, 1.6vw, 1.35rem);
+    font-weight: 500;
+}
+
+/* Alinhamento de ícones e textos dentro dos destaques */
+.hero-highlights li {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* Tamanho dos ícones dos destaques */
+.hero-highlights span {
+    font-size: 1.5rem;
+}
+
+/* Espaçamento vertical da seção de funcionalidades */
+.features-section {
+    padding: clamp(4rem, 8vw, 7rem) 0;
+}
+
+/* Cabeçalho centralizado da seção de recursos */
+.section-heading {
+    max-width: 42rem;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+/* Estilização dos títulos das seções de recursos e chamada final */
+.section-heading h2,
+.cta-content h2 {
+    margin: 0;
+    font-size: clamp(1.8rem, 3.5vw, 2.75rem);
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Lista vertical dos recursos da landing page */
+.feature-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+/* Linha de cada funcionalidade: imagem e texto lado a lado */
+.feature-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(2rem, 7vw, 6rem);
+    padding: 1rem 0;
+}
+
+/* Alternância da posição da imagem nos itens pares */
+.feature-item:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* Área reservada para a imagem de cada recurso */
+.feature-image {
+    flex: 0 1 45%;
+    display: flex;
+    justify-content: center;
+}
+
+/* Ajuste de tamanho das imagens dos recursos */
+.feature-image img {
+    display: block;
+    width: auto;
+    max-width: 100%;
+    max-height: 34rem;
+    object-fit: contain;
+}
+
+/* Área textual dos recursos */
+.feature-copy {
+    flex: 1 1 0;
+    max-width: 28rem;
+}
+
+/* Título de cada recurso */
+.feature-copy h3 {
+    margin: 0 0 1rem;
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 500;
+    line-height: 1.25;
+}
+
+/* Descrição textual de cada recurso */
+.feature-copy p {
+    margin: 0;
+    color: #536159;
+    font-size: 1.05rem;
+    line-height: 1.7;
+}
+
+/* Espaçamento externo da seção de chamada para download */
+.download-cta {
+    padding: 2rem 0 clamp(4rem, 8vw, 7rem);
+}
+
+/* Caixa centralizada de chamada final com fundo suave */
+.cta-content {
+    padding: clamp(2.5rem, 6vw, 5rem) 1.5rem;
+    border-radius: 1.5rem;
+    background: #f2f7f4;
+    text-align: center;
+}
+
+/* Título da área de download */
+.cta-content h2 {
+    max-width: 38rem;
+    margin: 0 auto 1.75rem;
+}
+
+/* Botão ampliado usado na chamada final */
+.cta-button {
+    min-width: 13rem;
+    min-height: 3.5rem;
+    font-size: 1.05rem;
+}
+
+/* Texto informativo abaixo do botão de download */
+.cta-note {
+    margin: 1rem 0 0;
+    color: #536159;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+/* Rodapé: separação visual e espaçamento superior/inferior */
+.site-footer {
+    border-top: 1px solid #e8eee9;
+    padding: 1.5rem 0;
+}
+
+/* Conteúdo do rodapé distribuído entre texto e redes sociais */
+.footer-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+/* Texto de direitos autorais do rodapé */
+.footer-content p {
+    margin: 0;
+    color: #536159;
+    font-size: 0.9rem;
+}
+
+/* Navegação horizontal dos ícones sociais */
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+/* Botões circulares das redes sociais */
+.social-link {
+    width: 2.75rem;
+    height: 2.75rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: #176b46;
+    background: #f2f7f4;
+    transition: background-color 160ms ease;
+}
+
+/* Estado visual dos links sociais ao passar o mouse */
+.social-link:hover {
+    background: #e2efe7;
+}
+
+/* Destaque de foco dos links sociais no teclado */
+.social-link:focus-visible {
+    outline: 3px solid #9bd6b8;
+    outline-offset: 3px;
+}
+
+/* Dimensões dos ícones SVG exibidos no rodapé */
+.social-icon {
+    display: block;
+    width: 1.5rem;
+    height: 1.5rem;
+}
+
+/* Ajustes responsivos para telas menores que 700px */
+@media (max-width: 700px) {
+    /* Reduz a largura lateral das áreas principais em dispositivos móveis */
+    .site-header,
+    .hero-content,
+    .content-container {
+        width: min(100% - 2rem, 1200px);
+    }
+
+    /* Ajusta altura e espaçamento do cabeçalho no mobile */
+    .site-header {
+        min-height: 4.5rem;
+    }
+
+    /* Recalcula a altura da seção hero considerando o cabeçalho menor */
+    .hero {
+        min-height: calc(100vh - 4.5rem);
+        min-height: calc(100svh - 4.5rem);
+        padding: 1.5rem 0 2rem;
+    }
+
+    /* Empilha os elementos do hero e centraliza o conteúdo */
+    .hero-content {
+        flex-direction: column;
+        gap: 1.5rem;
+        text-align: center;
+    }
+
+    /* Remove a divisão flexível fixa das áreas empilhadas */
+    .hero-copy,
+    .hero-highlights {
+        flex: 0 1 auto;
+    }
+
+    /* Redimensiona o título principal para telas menores */
+    .hero-copy h1 {
+        max-width: 27rem;
+        margin: 0 auto;
+        font-size: clamp(1.8rem, 8vw, 2.5rem);
+    }
+
+    /* Aproxima o subtítulo do título no layout compacto */
+    .eyebrow {
+        margin-bottom: 0.5rem;
+    }
+
+    /* Limita o tamanho da prévia do aplicativo no mobile */
+    .hero-preview img {
+        width: auto;
+        max-width: min(70vw, 18rem);
+        max-height: 48svh;
+    }
+
+    /* Organiza os destaques em uma linha flexível centralizada */
+    .hero-highlights {
+        align-items: center;
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 0.75rem 1.25rem;
+        font-size: 1rem;
+    }
+
+    /* Reduz o espaçamento entre ícone e texto dos destaques */
+    .hero-highlights li {
+        gap: 0.4rem;
+    }
+
+    /* Ajusta o tamanho dos ícones no layout mobile */
+    .hero-highlights span {
+        font-size: 1.2rem;
+    }
+
+    /* Reduz o espaçamento da seção de recursos no mobile */
+    .features-section {
+        padding: 4rem 0;
+    }
+
+    /* Aproxima o cabeçalho dos itens da seção de recursos */
+    .section-heading {
+        margin-bottom: 2rem;
+    }
+
+    /* Mantém os itens de recursos separados verticalmente */
+    .feature-list {
+        gap: 2rem;
+    }
+
+    /* Empilha imagem e texto em todos os recursos, inclusive os pares */
+    .feature-item,
+    .feature-item:nth-child(even) {
+        flex-direction: column;
+        gap: 1.25rem;
+        padding: 0;
+    }
+
+    /* Ajusta a altura máxima das imagens em telas menores */
+    .feature-image img {
+        max-height: 28rem;
+    }
+
+    /* Centraliza o texto dos recursos no layout móvel */
+    .feature-copy {
+        max-width: 32rem;
+        text-align: center;
+    }
+
+    /* Reduz o espaçamento abaixo dos títulos dos recursos */
+    .feature-copy h3 {
+        margin-bottom: 0.6rem;
+    }
+
+    /* Ajusta o tamanho das descrições no mobile */
+    .feature-copy p {
+        font-size: 1rem;
+    }
+
+    /* Ajusta o espaçamento da chamada final no mobile */
+    .download-cta {
+        padding: 1rem 0 4rem;
+    }
+
+    /* Reduz o preenchimento e o arredondamento da caixa de download */
+    .cta-content {
+        padding: 2.5rem 1.25rem;
+        border-radius: 1rem;
+    }
+
+    /* Empilha o texto e os links sociais no rodapé móvel */
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+        gap: 1rem;
+    }
+}
